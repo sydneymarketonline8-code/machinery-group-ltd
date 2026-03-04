@@ -1,0 +1,1626 @@
+[
+  {
+    "slug": "advertising-machineries",
+    "name": "Advertising Machineries",
+    "seoTitle": "Advertising Machineries for Sale UK & Export Worldwide | Machinery Group Ltd",
+    "seoDescription": "Browse laminating machines and heat press equipment supplied in the UK with worldwide export support.",
+    "heroImage": "/images/advertising-machineries.jpg",
+    "heroSubtitle": "Professional print, lamination and heat press solutions.",
+    "features": [
+      "Commercial-grade laminating and heat press machines",
+      "UK supply with worldwide export options",
+      "Support for parts and consumables"
+    ],
+    "faq": [
+      {
+        "question": "Do you deliver within the UK and export internationally?",
+        "answer": "Yes \u2014 we supply across the UK and can arrange worldwide shipping and export documentation."
+      },
+      {
+        "question": "Can I request a quote for bulk orders?",
+        "answer": "Yes \u2014 request a quote and our team will confirm pricing, lead time, and shipping options."
+      }
+    ],
+    "subcategories": [
+      {
+        "slug": "laminating-machines",
+        "name": "Laminating Machines",
+        "children": [
+          {
+            "slug": "63-inch-laminating-machines",
+            "name": "63 inch Laminating Machines"
+          },
+          {
+            "slug": "65-inch-laminating-machines",
+            "name": "65 inch Laminating Machines"
+          },
+          {
+            "slug": "67-inch-laminating-machines",
+            "name": "67 inch Laminating Machines"
+          }
+        ]
+      },
+      {
+        "slug": "heat-transferring-sublimation",
+        "name": "Heat Transferring and Sublimation",
+        "children": [
+          {
+            "slug": "pneumatic-heat-press-machines",
+            "name": "Pneumatic Heat Press Machines"
+          },
+          {
+            "slug": "manual-heat-press-machines",
+            "name": "Manual Heat Press Machines"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "automotive-machineries-tools",
+    "name": "Automotive Machineries & Tools",
+    "seoTitle": "Automotive Machineries & Tools for Sale UK & Export | Machinery Group Ltd",
+    "seoDescription": "Tire changers, wheel balancers, shop presses and workshop equipment supplied in the UK with export available.",
+    "heroImage": "/images/automotive-machineries-tools.jpg",
+    "heroSubtitle": "Workshop machines and tools for professional garages.",
+    "features": [
+      "Garage-grade tire and wheel equipment",
+      "Workshop essentials for servicing and fitment",
+      "UK supply + worldwide export support"
+    ],
+    "faq": [
+      {
+        "question": "Do you stock accessories and replacement parts?",
+        "answer": "Yes \u2014 accessories and parts are available across key automotive machine lines."
+      },
+      {
+        "question": "Can I buy now or request a quote?",
+        "answer": "You can request a quote for bulk orders or proceed with direct purchase when available."
+      }
+    ],
+    "subcategories": [
+      {
+        "slug": "tire-changers",
+        "name": "Tire Changers",
+        "children": [
+          {
+            "slug": "tire-changers",
+            "name": "Tire Changers"
+          }
+        ]
+      },
+      {
+        "slug": "tire-changer-accessories-parts",
+        "name": "Tire Changer Accessories & Parts",
+        "children": []
+      },
+      {
+        "slug": "wheel-balancers",
+        "name": "Wheel Balancers",
+        "children": [
+          {
+            "slug": "wheel-balancers",
+            "name": "Wheel Balancers"
+          }
+        ]
+      },
+      {
+        "slug": "wheel-balancer-accessories-parts",
+        "name": "Wheel Balancer Accessories & Parts",
+        "children": []
+      },
+      {
+        "slug": "tc-wb-combo",
+        "name": "TC & WB Combo",
+        "children": []
+      },
+      {
+        "slug": "shop-press",
+        "name": "Shop Press",
+        "children": [
+          {
+            "slug": "shop-press",
+            "name": "Shop Press"
+          }
+        ]
+      },
+      {
+        "slug": "shop-equipments",
+        "name": "Shop Equipments",
+        "children": [
+          {
+            "slug": "shop-equipments",
+            "name": "Shop Equipments"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "generators",
+    "name": "Generators",
+    "seoTitle": "Generators for Sale UK & Export Worldwide | Machinery Group Ltd",
+    "seoDescription": "Industrial and portable generators supplied across the UK with worldwide export available.",
+    "heroImage": "/images/generators.jpg",
+    "heroSubtitle": "Reliable power solutions for sites, workshops and backup power.",
+    "features": [
+      "Industrial-grade power solutions",
+      "Support for UK delivery and worldwide export",
+      "Ideal for construction, agriculture and industrial use"
+    ],
+    "faq": [
+      {
+        "question": "Do you offer UK delivery and export?",
+        "answer": "Yes \u2014 we deliver in the UK and can ship internationally with export documentation."
+      },
+      {
+        "question": "Can you help me choose the right generator size?",
+        "answer": "Yes \u2014 tell us your requirements and we\u2019ll recommend suitable options."
+      }
+    ],
+    "subcategories": []
+  },
+  {
+    "slug": "janitorial-cleaning-machineries",
+    "name": "Janitorial & Cleaning Machineries",
+    "seoTitle": "Janitorial & Cleaning Machineries for Sale UK & Export | Machinery Group Ltd",
+    "seoDescription": "Vacuum cleaners, pressure washers, and industrial ultrasonic cleaners supplied in the UK with export available.",
+    "heroImage": "/images/janitorial-cleaning-machineries.jpg",
+    "heroSubtitle": "Professional cleaning equipment for commercial and industrial use.",
+    "features": [
+      "Industrial vacuum and pressure washing solutions",
+      "Ultrasonic cleaning for parts and components",
+      "UK supply with worldwide export options"
+    ],
+    "faq": [
+      {
+        "question": "Are these machines suitable for industrial sites?",
+        "answer": "Yes \u2014 the ranges listed are designed for commercial and industrial environments."
+      },
+      {
+        "question": "Can I request a quote for multiple units?",
+        "answer": "Yes \u2014 we handle bulk orders and trade pricing where applicable."
+      }
+    ],
+    "subcategories": [
+      {
+        "slug": "vacuum-cleaners",
+        "name": "Vacuum Cleaners",
+        "children": [
+          {
+            "slug": "110v-1phase-vacuum-cleaner",
+            "name": "110V 1Phase Vacuum Cleaner"
+          },
+          {
+            "slug": "230v-3phase-vacuum-cleaner",
+            "name": "230V 3Phase Vacuum Cleaner"
+          },
+          {
+            "slug": "480v-3phase-vacuum-cleaner",
+            "name": "480V 3Phase Vacuum Cleaner"
+          }
+        ]
+      },
+      {
+        "slug": "pressure-washers",
+        "name": "Pressure Washers",
+        "children": [
+          {
+            "slug": "portable-pressure-washers",
+            "name": "Portable Pressure Washers"
+          },
+          {
+            "slug": "skid-mounted-pressure-washers",
+            "name": "Skid Mounted Pressure Washers"
+          }
+        ]
+      },
+      {
+        "slug": "ultrasonic-cleaner",
+        "name": "Ultrasonic Cleaner",
+        "children": [
+          {
+            "slug": "12-gal-industrial-ultrasonic-cleaner",
+            "name": "12 Gal Industrial Ultrasonic Cleaner"
+          },
+          {
+            "slug": "32-gal-industrial-ultrasonic-cleaner",
+            "name": "32 Gal Industrial Ultrasonic Cleaner"
+          },
+          {
+            "slug": "81-gal-industrial-ultrasonic-cleaner",
+            "name": "81 Gal Industrial Ultrasonic Cleaner"
+          },
+          {
+            "slug": "110-gal-industrial-ultrasonic-cleaner",
+            "name": "110 Gal Industrial Ultrasonic Cleaner"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laboratory-machineries-supplies",
+    "name": "Laboratory Machineries & Supplies",
+    "seoTitle": "Laboratory Machineries & Supplies UK & Export | Machinery Group Ltd",
+    "seoDescription": "Ultrasonic cleaners, dry cabinets and clean benches supplied in the UK with worldwide export support.",
+    "heroImage": "/images/laboratory-machineries-supplies.jpg",
+    "heroSubtitle": "Clean, controlled lab equipment for precision work.",
+    "features": [
+      "Industrial ultrasonic cleaning systems",
+      "Humidity-controlled dry and nitrogen cabinets",
+      "Laminar flow benches and accessories"
+    ],
+    "faq": [
+      {
+        "question": "Can you support global buyers with export documentation?",
+        "answer": "Yes \u2014 we can assist with documentation and shipping options."
+      },
+      {
+        "question": "Do you supply accessories for clean benches?",
+        "answer": "Yes \u2014 accessories are listed under each bench category."
+      }
+    ],
+    "subcategories": [
+      {
+        "slug": "ultrasonic-cleaner",
+        "name": "Ultrasonic Cleaner",
+        "children": [
+          {
+            "slug": "12-gal-industrial-ultrasonic-cleaner",
+            "name": "12 Gal Industrial Ultrasonic Cleaner"
+          },
+          {
+            "slug": "32-gal-industrial-ultrasonic-cleaner",
+            "name": "32 Gal Industrial Ultrasonic Cleaner"
+          },
+          {
+            "slug": "81-gal-industrial-ultrasonic-cleaner",
+            "name": "81 Gal Industrial Ultrasonic Cleaner"
+          },
+          {
+            "slug": "110-gal-industrial-ultrasonic-cleaner",
+            "name": "110 Gal Industrial Ultrasonic Cleaner"
+          }
+        ]
+      },
+      {
+        "slug": "dry-cabinets",
+        "name": "Dry Cabinets",
+        "children": [
+          {
+            "slug": "1-10-percent-dry-cabinets",
+            "name": "1-10% Dry Cabinets"
+          },
+          {
+            "slug": "20-60-percent-dry-cabinets",
+            "name": "20-60% Dry Cabinets"
+          },
+          {
+            "slug": "1-60-percent-nitrogen-cabinets",
+            "name": "1-60% Nitrogen Cabinets"
+          }
+        ]
+      },
+      {
+        "slug": "laminar-flow-air-clean-bench",
+        "name": "Laminar Flow Air Clean Bench",
+        "children": [
+          {
+            "slug": "clean-bench",
+            "name": "Clean Bench"
+          },
+          {
+            "slug": "clean-bench-accessories",
+            "name": "Clean Bench Accessories"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "lawn-garden-machinery",
+    "name": "Lawn & Garden Machinery",
+    "seoTitle": "Lawn & Garden Machinery for Sale UK & Export | Machinery Group Ltd",
+    "seoDescription": "Mini dumpers, wood chippers, stump grinders, trenchers and mowers supplied in the UK with worldwide export support.",
+    "heroImage": "/images/lawn-garden-machinery.jpg",
+    "heroSubtitle": "Compact machines built for landscaping and outdoor work.",
+    "features": [
+      "Equipment for landscaping, grounds and smallholding work",
+      "Choice of power and size options by category",
+      "UK supply with worldwide export options"
+    ],
+    "faq": [
+      {
+        "question": "Do you supply parts and blades for chippers and grinders?",
+        "answer": "Yes \u2014 check Spare Parts for blades, belts and consumables."
+      },
+      {
+        "question": "Can I request a quote for multiple machines?",
+        "answer": "Yes \u2014 we can quote for trade and bulk orders."
+      }
+    ],
+    "subcategories": [
+      {
+        "slug": "mini-dumpers",
+        "name": "Mini Dumpers",
+        "children": [
+          {
+            "slug": "electric-mini-dumpers",
+            "name": "Electric Mini Dumpers"
+          },
+          {
+            "slug": "wheeled-mini-dumpers",
+            "name": "Wheeled Mini Dumpers"
+          },
+          {
+            "slug": "tracked-mini-dumpers",
+            "name": "Tracked Mini Dumpers"
+          }
+        ]
+      },
+      {
+        "slug": "wood-chippers",
+        "name": "Wood Chippers",
+        "children": [
+          {
+            "slug": "4-in-wood-chippers",
+            "name": "4 in Wood Chippers"
+          },
+          {
+            "slug": "5-in-wood-chippers",
+            "name": "5 in Wood Chippers"
+          },
+          {
+            "slug": "6-in-wood-chippers",
+            "name": "6 in Wood Chippers"
+          },
+          {
+            "slug": "7-in-wood-chippers",
+            "name": "7 in Wood Chippers"
+          },
+          {
+            "slug": "8-in-wood-chippers",
+            "name": "8 in Wood Chippers"
+          }
+        ]
+      },
+      {
+        "slug": "stump-grinders",
+        "name": "Stump Grinders",
+        "children": [
+          {
+            "slug": "12-inch-stump-grinder",
+            "name": "12 inch Stump Grinder"
+          },
+          {
+            "slug": "15-inch-stump-grinders",
+            "name": "15 inch Stump Grinders"
+          }
+        ]
+      },
+      {
+        "slug": "mini-trenchers",
+        "name": "Mini Trenchers",
+        "children": [
+          {
+            "slug": "18-inch-mini-trencher",
+            "name": "18 inch Mini Trencher"
+          },
+          {
+            "slug": "24-inch-mini-trencher",
+            "name": "24 inch Mini Trencher"
+          }
+        ]
+      },
+      {
+        "slug": "lawn-mowers",
+        "name": "Lawn Mowers",
+        "children": [
+          {
+            "slug": "atv-mower",
+            "name": "ATV Mower"
+          },
+          {
+            "slug": "walk-behind-mowers",
+            "name": "Walk Behind Mowers"
+          }
+        ]
+      },
+      {
+        "slug": "log-splitters",
+        "name": "Log Splitters",
+        "children": [
+          {
+            "slug": "kinetic-log-splitter",
+            "name": "Kinetic Log Splitter"
+          },
+          {
+            "slug": "log-splitter-processor-conveyor",
+            "name": "Log Splitter Processor with Conveyor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "material-handling-storage-machineries",
+    "name": "Material Handling & Storage Machineries",
+    "seoTitle": "Material Handling & Storage Machineries UK & Export | Machinery Group Ltd",
+    "seoDescription": "Pallet jacks, stackers, lift tables, storage cabinets and HVLS fans supplied in the UK with export available.",
+    "heroImage": "/images/material-handling-storage-machineries.jpg",
+    "heroSubtitle": "Move, lift and store more efficiently with industrial equipment.",
+    "features": [
+      "Electric pallet jacks and stackers for warehouses",
+      "Lift tables across multiple load ratings",
+      "Storage and HVAC solutions for industrial spaces"
+    ],
+    "faq": [
+      {
+        "question": "Do you supply higher capacity lift tables?",
+        "answer": "Yes \u2014 multiple load ratings are listed under Lift Tables."
+      },
+      {
+        "question": "Can you export warehouse equipment?",
+        "answer": "Yes \u2014 worldwide shipping can be arranged."
+      }
+    ],
+    "subcategories": [
+      {
+        "slug": "pallet-jacks",
+        "name": "Pallet Jacks",
+        "children": [
+          {
+            "slug": "3300lbs-electric-pallet-jacks",
+            "name": "3300lbs Electric Pallet Jacks"
+          },
+          {
+            "slug": "4400lbs-electric-pallet-jacks",
+            "name": "4400lbs Electric Pallet Jacks"
+          }
+        ]
+      },
+      {
+        "slug": "pallet-stackers",
+        "name": "Pallet Stackers",
+        "children": [
+          {
+            "slug": "3300lbs-semi-electric-stackers",
+            "name": "3300lbs Semi-Electric Stackers"
+          },
+          {
+            "slug": "2640lbs-full-electric-stackers",
+            "name": "2640lbs Full Electric Stackers"
+          },
+          {
+            "slug": "3300lbs-full-electric-stackers",
+            "name": "3300lbs Full Electric Stackers"
+          }
+        ]
+      },
+      {
+        "slug": "lift-tables",
+        "name": "Lift Tables",
+        "children": [
+          {
+            "slug": "2200lbs-manual-mobile-lift-tables",
+            "name": "2200lbs Manual Mobile Lift Tables"
+          },
+          {
+            "slug": "2200lbs-electric-stationary-lift-tables",
+            "name": "2200lbs Electric Stationary Lift Tables"
+          },
+          {
+            "slug": "3300lbs-electric-stationary-lift-tables",
+            "name": "3300lbs Electric Stationary Lift Tables"
+          },
+          {
+            "slug": "4400lbs-electric-stationary-lift-tables",
+            "name": "4400lbs Electric Stationary Lift Tables"
+          },
+          {
+            "slug": "6600lbs-electric-stationary-lift-tables",
+            "name": "6600lbs Electric Stationary Lift Tables"
+          },
+          {
+            "slug": "8800lbs-electric-stationary-lift-tables",
+            "name": "8800lbs Electric Stationary Lift Tables"
+          }
+        ]
+      },
+      {
+        "slug": "storage",
+        "name": "Storage",
+        "children": [
+          {
+            "slug": "9-drawer-tool-cabinets",
+            "name": "9 Drawer Tool Cabinets"
+          },
+          {
+            "slug": "10-drawer-tool-cabinets",
+            "name": "10 Drawer Tool Cabinets"
+          },
+          {
+            "slug": "11-drawer-tool-cabinets",
+            "name": "11 Drawer Tool Cabinets"
+          },
+          {
+            "slug": "dividers-modular-tool-cabinet",
+            "name": "Dividers For Modular Tool Cabinet"
+          }
+        ]
+      },
+      {
+        "slug": "hvac",
+        "name": "HVAC",
+        "children": [
+          {
+            "slug": "16ft-hvls-industrial-ceiling-fans",
+            "name": "16FT HVLS Industrial Ceiling Fans"
+          },
+          {
+            "slug": "18ft-hvls-industrial-ceiling-fans",
+            "name": "18FT HVLS Industrial Ceiling Fans"
+          },
+          {
+            "slug": "20ft-hvls-industrial-ceiling-fans",
+            "name": "20FT HVLS Industrial Ceiling Fans"
+          },
+          {
+            "slug": "24ft-hvls-industrial-ceiling-fans",
+            "name": "24FT HVLS Industrial Ceiling Fans"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "metalworking-machineries",
+    "name": "Metalworking Machineries",
+    "seoTitle": "Metalworking Machineries for Sale UK & Export | Machinery Group Ltd",
+    "seoDescription": "Centre lathes, mills, drills and sheet metal fabrication equipment supplied in the UK with worldwide export available.",
+    "heroImage": "/images/metalworking-machineries.jpg",
+    "heroSubtitle": "Precision machines for metal fabrication and workshop production.",
+    "features": [
+      "Centre lathes across popular swing sizes",
+      "Milling and drilling machines for workshops",
+      "Sheet metal bending, shear and roll solutions"
+    ],
+    "faq": [
+      {
+        "question": "Do you supply stands and accessories for machines?",
+        "answer": "Yes \u2014 see Stand & Accessories for machine stands."
+      },
+      {
+        "question": "Can you help with export shipping?",
+        "answer": "Yes \u2014 we support worldwide export and documentation."
+      }
+    ],
+    "subcategories": [
+      {
+        "slug": "centre-lathes",
+        "name": "Centre Lathes",
+        "children": [
+          {
+            "slug": "8-11-swing-lathes",
+            "name": "8''-11''Swing Lathes"
+          },
+          {
+            "slug": "14-16-swing-lathes",
+            "name": "14''-16''Swing Lathes"
+          },
+          {
+            "slug": "lathes-mill-drill-combination",
+            "name": "Lathes & Mill Drill Combination"
+          }
+        ]
+      },
+      {
+        "slug": "drills-mills",
+        "name": "Drills & Mills",
+        "children": [
+          {
+            "slug": "mill-drill-machine",
+            "name": "Mill/Drill Machine"
+          }
+        ]
+      },
+      {
+        "slug": "sheet-metal-fabrication",
+        "name": "Sheet Metal & Fabrication",
+        "children": [
+          {
+            "slug": "magnetic-bending-machines",
+            "name": "Magnetic Bending Machines"
+          },
+          {
+            "slug": "manual-bending-brake",
+            "name": "Manual Bending Brake"
+          },
+          {
+            "slug": "combination-shear-brake-roll",
+            "name": "Combination Shear Brake & Roll"
+          },
+          {
+            "slug": "foot-clamp-brake",
+            "name": "Foot Clamp Brake"
+          }
+        ]
+      },
+      {
+        "slug": "stand-accessories",
+        "name": "Stand & Accessories",
+        "children": [
+          {
+            "slug": "mill-drill-machine-stand",
+            "name": "Mill/Drill Machine Stand"
+          },
+          {
+            "slug": "metal-lathe-machine-stand",
+            "name": "Metal Lathe Machine Stand"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mini-excavator-machineries-attachments",
+    "name": "Mini Excavator Machineries & Attachments",
+    "seoTitle": "Mini Excavators & Attachments UK & Export | Machinery Group Ltd",
+    "seoDescription": "Mini excavators in 1.0\u20131.7 ton classes and attachments including augers, breakers, buckets and compactors.",
+    "heroImage": "/images/mini-excavator-machineries-attachments.jpg",
+    "heroSubtitle": "Compact excavators and attachments for digging, landscaping and utilities.",
+    "features": [
+      "Compact excavator options by tonnage",
+      "Attachments for multiple site tasks",
+      "UK supply with worldwide export support"
+    ],
+    "faq": [
+      {
+        "question": "Can I buy attachments separately?",
+        "answer": "Yes \u2014 attachments can be purchased individually or as a set."
+      },
+      {
+        "question": "Do you deliver in the UK and export worldwide?",
+        "answer": "Yes \u2014 UK delivery and worldwide export are available."
+      }
+    ],
+    "subcategories": [
+      {
+        "slug": "mini-excavator",
+        "name": "Mini Excavator",
+        "children": [
+          {
+            "slug": "1-0-ton-mini-excavator",
+            "name": "1.0 Ton Mini Excavator"
+          },
+          {
+            "slug": "1-2-ton-mini-excavator",
+            "name": "1.2 Ton Mini Excavator"
+          },
+          {
+            "slug": "1-7-ton-mini-excavator",
+            "name": "1.7 Ton Mini Excavator"
+          }
+        ]
+      },
+      {
+        "slug": "mini-excavator-attachments",
+        "name": "Mini Excavator Attachments",
+        "children": [
+          {
+            "slug": "auger",
+            "name": "Auger"
+          },
+          {
+            "slug": "breaker-hammer",
+            "name": "Breaker Hammer"
+          },
+          {
+            "slug": "tilt-bucket",
+            "name": "Tilt Bucket"
+          },
+          {
+            "slug": "attachment-set",
+            "name": "Attachment Set"
+          },
+          {
+            "slug": "compactor",
+            "name": "Compactor"
+          },
+          {
+            "slug": "digging-bucket",
+            "name": "Digging Bucket"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mini-track-loader-machinery-attachments",
+    "name": "Mini Track Loader Machinery & Attachments",
+    "seoTitle": "Mini Track Loaders & Attachments UK & Export | Machinery Group Ltd",
+    "seoDescription": "Mini track loaders and attachments including buckets, grapples, augers, trenchers and forestry mulchers.",
+    "heroImage": "/images/mini-track-loader-machinery-attachments.jpg",
+    "heroSubtitle": "Versatile mini loaders built for worksite efficiency.",
+    "features": [
+      "Loader and attachment options for multiple tasks",
+      "Parts availability for ongoing support",
+      "UK supply with worldwide export support"
+    ],
+    "faq": [
+      {
+        "question": "Do you supply mini track loader parts?",
+        "answer": "Yes \u2014 see Mini Track Loader Parts for available parts listings."
+      },
+      {
+        "question": "Can I request a quote for a full attachment package?",
+        "answer": "Yes \u2014 request a quote and we\u2019ll build a package for your needs."
+      }
+    ],
+    "subcategories": [
+      {
+        "slug": "mini-track-loader",
+        "name": "Mini Track Loader",
+        "children": [
+          {
+            "slug": "croba-stl1000-mini-loader",
+            "name": "Croba STL1000 Mini Loader"
+          }
+        ]
+      },
+      {
+        "slug": "mini-track-loader-attachments",
+        "name": "Mini Track Loader Attachments",
+        "children": [
+          {
+            "slug": "4-in-1-bucket",
+            "name": "4-In-1 Bucket"
+          },
+          {
+            "slug": "grapple-bucket",
+            "name": "Grapple Bucket"
+          },
+          {
+            "slug": "log-grapple",
+            "name": "Log Grapple"
+          },
+          {
+            "slug": "rock-bucket",
+            "name": "Rock Bucket"
+          },
+          {
+            "slug": "lifting-jib",
+            "name": "Lifting Jib"
+          },
+          {
+            "slug": "pallet-fork",
+            "name": "Pallet Fork"
+          },
+          {
+            "slug": "stump-bucket",
+            "name": "Stump Bucket"
+          },
+          {
+            "slug": "timber-grab",
+            "name": "Timber Grab"
+          },
+          {
+            "slug": "breaker",
+            "name": "Breaker"
+          },
+          {
+            "slug": "land-leveler",
+            "name": "Land Leveler"
+          },
+          {
+            "slug": "brush-cutter",
+            "name": "Brush Cutter"
+          },
+          {
+            "slug": "drive-auger",
+            "name": "Drive Auger"
+          },
+          {
+            "slug": "dozer-blade",
+            "name": "Dozer Blade"
+          },
+          {
+            "slug": "scarifier",
+            "name": "Scarifier"
+          },
+          {
+            "slug": "drum-forestry-mulcher",
+            "name": "Drum Forestry Mulcher"
+          },
+          {
+            "slug": "box-broom-sweeper",
+            "name": "Box Broom Sweeper"
+          },
+          {
+            "slug": "trencher",
+            "name": "Trencher"
+          }
+        ]
+      },
+      {
+        "slug": "mini-track-loader-parts",
+        "name": "Mini Track Loader Parts",
+        "children": [
+          {
+            "slug": "mini-track-loader-parts",
+            "name": "Mini Track Loader Parts"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pneumatic-machineries-accessories",
+    "name": "Pneumatic Machineries & Accessories",
+    "seoTitle": "Pneumatic Machineries & Accessories UK & Export | Machinery Group Ltd",
+    "seoDescription": "Air dryers, combined compressors, rotary screw compressors and air filtration accessories supplied in the UK with export available.",
+    "heroImage": "/images/pneumatic-machineries-accessories.jpg",
+    "heroSubtitle": "Compressed air systems for workshops and industrial lines.",
+    "features": [
+      "Rotary screw and combined compressor options",
+      "Air dryers across multiple CFM ratings",
+      "Filters and elements for maintenance"
+    ],
+    "faq": [
+      {
+        "question": "Do you offer different airflow (CFM) options?",
+        "answer": "Yes \u2014 compressors and dryers are listed by CFM to match your requirements."
+      },
+      {
+        "question": "Can you ship pneumatic equipment worldwide?",
+        "answer": "Yes \u2014 worldwide export can be arranged."
+      }
+    ],
+    "subcategories": [
+      {
+        "slug": "air-dryer",
+        "name": "Air Dryer",
+        "children": [
+          {
+            "slug": "50cfm-air-dryer",
+            "name": "50CFM Air Dryer"
+          },
+          {
+            "slug": "100cfm-air-dryer",
+            "name": "100CFM Air Dryer"
+          },
+          {
+            "slug": "150cfm-air-dryer",
+            "name": "150CFM Air Dryer"
+          },
+          {
+            "slug": "196cfm-air-dryer",
+            "name": "196CFM Air Dryer"
+          }
+        ]
+      },
+      {
+        "slug": "combined-air-compressor",
+        "name": "Combined Air Compressor",
+        "children": [
+          {
+            "slug": "32cfm-combined-air-compressor",
+            "name": "32CFM Combined Air Compressor"
+          },
+          {
+            "slug": "45cfm-combined-air-compressor",
+            "name": "45CFM Combined Air Compressor"
+          },
+          {
+            "slug": "78cfm-combined-air-compressor",
+            "name": "78CFM Combined Air Compressor"
+          }
+        ]
+      },
+      {
+        "slug": "rotary-screw-air-compressor",
+        "name": "Rotary Screw Air Compressor",
+        "children": [
+          {
+            "slug": "32cfm-rotary-screw-air-compressor",
+            "name": "32CFM Rotary Screw Air Compressor"
+          },
+          {
+            "slug": "45cfm-rotary-screw-air-compressor",
+            "name": "45CFM Rotary Screw Air Compressor"
+          },
+          {
+            "slug": "78cfm-rotary-screw-air-compressor",
+            "name": "78CFM Rotary Screw Air Compressor"
+          },
+          {
+            "slug": "106cfm-rotary-screw-air-compressor",
+            "name": "106CFM Rotary Screw Air Compressor"
+          },
+          {
+            "slug": "220cfm-rotary-screw-air-compressor",
+            "name": "220CFM Rotary Screw Air Compressor"
+          }
+        ]
+      },
+      {
+        "slug": "air-compressor-accessories",
+        "name": "Air Compressor Accessories",
+        "children": [
+          {
+            "slug": "filter-for-maintenance",
+            "name": "Filter for Maintenance"
+          },
+          {
+            "slug": "compressed-air-filter",
+            "name": "Compressed Air Filter"
+          },
+          {
+            "slug": "element-for-compressed-air-filter",
+            "name": "Element for Compressed Air Filter"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "skid-steer-attachments",
+    "name": "Skid Steer Attachments",
+    "seoTitle": "Skid Steer Attachments UK & Export | Machinery Group Ltd",
+    "seoDescription": "Skid steer grapples, backhoes, trenchers, sweepers, augers and more supplied in the UK with export available.",
+    "heroImage": "/images/skid-steer-attachments.jpg",
+    "heroSubtitle": "Attachments that turn a skid steer into a multi-tool.",
+    "features": [
+      "Attachments for earthmoving, lifting, clearing and sweeping",
+      "Grapples, trenchers, backhoes and specialist tools",
+      "UK supply with worldwide export support"
+    ],
+    "faq": [
+      {
+        "question": "Do you have multiple trencher options?",
+        "answer": "Yes \u2014 see Trenchers for standard and side shaft options."
+      },
+      {
+        "question": "Can I export attachments internationally?",
+        "answer": "Yes \u2014 we can ship attachments worldwide."
+      }
+    ],
+    "subcategories": [
+      {
+        "slug": "skid-steer-land-planes",
+        "name": "Skid Steer Land Planes",
+        "children": []
+      },
+      {
+        "slug": "skid-steer-crane-jibs",
+        "name": "Skid Steer Crane Jibs",
+        "children": []
+      },
+      {
+        "slug": "skid-steer-stump-buckets",
+        "name": "Skid Steer Stump Buckets",
+        "children": []
+      },
+      {
+        "slug": "skid-steer-stump-grinder",
+        "name": "Skid Steer Stump Grinder",
+        "children": []
+      },
+      {
+        "slug": "skid-steer-mowers",
+        "name": "Skid Steer Mowers",
+        "children": []
+      },
+      {
+        "slug": "grapples",
+        "name": "Grapples",
+        "children": [
+          {
+            "slug": "log-grapples",
+            "name": "Log Grapples"
+          },
+          {
+            "slug": "root-grapples",
+            "name": "Root Grapples"
+          },
+          {
+            "slug": "bale-grippers",
+            "name": "Bale Grippers"
+          },
+          {
+            "slug": "drum-grapples",
+            "name": "Drum Grapples"
+          },
+          {
+            "slug": "grapple-buckets",
+            "name": "Grapple Buckets"
+          }
+        ]
+      },
+      {
+        "slug": "backhoes",
+        "name": "Backhoes",
+        "children": [
+          {
+            "slug": "backhoe-arm-attachment",
+            "name": "Backhoe Arm Attachment"
+          },
+          {
+            "slug": "rotary-backhoe",
+            "name": "Rotary Backhoe"
+          }
+        ]
+      },
+      {
+        "slug": "dozer-blades",
+        "name": "Dozer Blades",
+        "children": []
+      },
+      {
+        "slug": "trenchers",
+        "name": "Trenchers",
+        "children": [
+          {
+            "slug": "standard-trenchers",
+            "name": "Standard Trenchers"
+          },
+          {
+            "slug": "side-shaft-trenchers",
+            "name": "Side Shaft Trenchers"
+          }
+        ]
+      },
+      {
+        "slug": "clamp-on-bale-spear",
+        "name": "Clamp-On Bale Spear",
+        "children": []
+      },
+      {
+        "slug": "broom-sweeper",
+        "name": "Broom Sweeper",
+        "children": []
+      },
+      {
+        "slug": "auger",
+        "name": "Auger",
+        "children": []
+      },
+      {
+        "slug": "concrete-mixer",
+        "name": "Concrete Mixer",
+        "children": []
+      },
+      {
+        "slug": "rotary-rock-picker",
+        "name": "Rotary Rock Picker",
+        "children": []
+      },
+      {
+        "slug": "skid-steer-3pt-pto-adapter",
+        "name": "Skid Steer 3PT PTO Adapter",
+        "children": []
+      },
+      {
+        "slug": "skid-steer-rotary-tiller",
+        "name": "Skid Steer Rotary Tiller",
+        "children": []
+      },
+      {
+        "slug": "skid-steer-wood-chipper",
+        "name": "Skid Steer Wood Chipper",
+        "children": []
+      },
+      {
+        "slug": "skid-steer-land-ripper",
+        "name": "Skid Steer Land Ripper",
+        "children": []
+      }
+    ]
+  },
+  {
+    "slug": "spare-parts",
+    "name": "Spare Parts",
+    "seoTitle": "Spare Parts for Machinery UK & Export | Machinery Group Ltd",
+    "seoDescription": "Engine parts, PTO shafts, belts, blades, filters, tires and more \u2014 supplied in the UK with worldwide export available.",
+    "heroImage": "/images/spare-parts.jpg",
+    "heroSubtitle": "Consumables and spares to keep your machines running.",
+    "features": [
+      "Wide range of maintenance and replacement parts",
+      "Compatible across multiple machinery categories",
+      "UK supply with worldwide export support"
+    ],
+    "faq": [
+      {
+        "question": "Can you ship spare parts internationally?",
+        "answer": "Yes \u2014 worldwide shipping is available for spare parts."
+      },
+      {
+        "question": "Do you stock blades and belts?",
+        "answer": "Yes \u2014 see Chipper Blades and Belts for common consumables."
+      }
+    ],
+    "subcategories": [
+      {
+        "slug": "engine-parts",
+        "name": "Engine Parts",
+        "children": []
+      },
+      {
+        "slug": "pto-shafts",
+        "name": "PTO Shafts",
+        "children": []
+      },
+      {
+        "slug": "belts",
+        "name": "Belts",
+        "children": []
+      },
+      {
+        "slug": "chipper-blades",
+        "name": "Chipper Blades",
+        "children": []
+      },
+      {
+        "slug": "mower-hammers-blades",
+        "name": "Mower Hammers & Blades",
+        "children": []
+      },
+      {
+        "slug": "teeth",
+        "name": "Teeth",
+        "children": []
+      },
+      {
+        "slug": "clutches",
+        "name": "Clutches",
+        "children": []
+      },
+      {
+        "slug": "mini-track-loader-parts",
+        "name": "Mini Track Loader Parts",
+        "children": []
+      },
+      {
+        "slug": "automotive-parts",
+        "name": "Automotive Parts",
+        "children": []
+      },
+      {
+        "slug": "air-compressor-accessories",
+        "name": "Air Compressor Accessories",
+        "children": []
+      },
+      {
+        "slug": "sawmill-trailer-kits",
+        "name": "Sawmill Trailer Kits",
+        "children": []
+      },
+      {
+        "slug": "sawmill-track-extensions",
+        "name": "Sawmill Track Extensions",
+        "children": []
+      },
+      {
+        "slug": "backhoe-buckets",
+        "name": "Backhoe Buckets",
+        "children": []
+      },
+      {
+        "slug": "covers",
+        "name": "Covers",
+        "children": []
+      },
+      {
+        "slug": "filters",
+        "name": "Filters",
+        "children": []
+      },
+      {
+        "slug": "pulleys",
+        "name": "Pulleys",
+        "children": []
+      },
+      {
+        "slug": "tires",
+        "name": "Tires",
+        "children": []
+      },
+      {
+        "slug": "others",
+        "name": "Others",
+        "children": []
+      }
+    ]
+  },
+  {
+    "slug": "tractor-machinery-attachments",
+    "name": "Tractor Machinery & Attachments",
+    "seoTitle": "Tractor Machinery & Attachments UK & Export | Machinery Group Ltd",
+    "seoDescription": "PTO mowers, chippers, backhoes, stump grinders, tillage and hay equipment supplied in the UK with worldwide export support.",
+    "heroImage": "/images/tractor-machinery-attachments.jpg",
+    "heroSubtitle": "PTO-driven and implement solutions for farming and land management.",
+    "features": [
+      "Flail, finishing and boom mowing solutions",
+      "Chippers, backhoes and stump grinders",
+      "Tillage, landscaping and hay equipment ranges"
+    ],
+    "faq": [
+      {
+        "question": "Do you supply both light-duty and heavy-duty attachments?",
+        "answer": "Yes \u2014 see PTO Flail Mowers for a full duty range."
+      },
+      {
+        "question": "Do you export tractor attachments worldwide?",
+        "answer": "Yes \u2014 worldwide export and shipping can be arranged."
+      }
+    ],
+    "subcategories": [
+      {
+        "slug": "snow-blower",
+        "name": "Snow Blower",
+        "children": [
+          {
+            "slug": "snow-blower",
+            "name": "Snow Blower"
+          }
+        ]
+      },
+      {
+        "slug": "pto-flail-mowers",
+        "name": "PTO Flail Mowers",
+        "children": [
+          {
+            "slug": "light-duty-flail-mowers",
+            "name": "Light-duty Flail Mowers"
+          },
+          {
+            "slug": "medium-duty-flail-mower",
+            "name": "Medium-duty Flail Mower"
+          },
+          {
+            "slug": "heavy-duty-flail-mowers",
+            "name": "Heavy-duty Flail Mowers"
+          },
+          {
+            "slug": "hydraulic-side-shift-flail-mower",
+            "name": "Hydraulic Side Shift Flail Mower"
+          },
+          {
+            "slug": "standard-ditch-bank-flail-mowers",
+            "name": "Standard Ditch Bank Flail Mowers"
+          },
+          {
+            "slug": "heavy-duty-ditch-bank-flail-mowers",
+            "name": "Heavy-duty Ditch Bank Flail Mowers"
+          }
+        ]
+      },
+      {
+        "slug": "pto-finishing-mowers",
+        "name": "PTO Finishing Mowers",
+        "children": [
+          {
+            "slug": "pto-finishing-mowers",
+            "name": "PTO Finishing Mowers"
+          }
+        ]
+      },
+      {
+        "slug": "pto-boom-mower",
+        "name": "PTO Boom Mower",
+        "children": [
+          {
+            "slug": "pto-boom-mower",
+            "name": "PTO Boom Mower"
+          }
+        ]
+      },
+      {
+        "slug": "potato-harvester",
+        "name": "Potato Harvester",
+        "children": [
+          {
+            "slug": "potato-harvester",
+            "name": "Potato Harvester"
+          }
+        ]
+      },
+      {
+        "slug": "pto-wood-chippers",
+        "name": "PTO Wood Chippers",
+        "children": [
+          {
+            "slug": "standard-pto-wood-chipper",
+            "name": "Standard PTO Wood Chipper"
+          },
+          {
+            "slug": "hydraulic-pto-wood-chipper",
+            "name": "Hydraulic PTO Wood Chipper"
+          }
+        ]
+      },
+      {
+        "slug": "pto-backhoes",
+        "name": "PTO Backhoes",
+        "children": [
+          {
+            "slug": "pto-backhoes",
+            "name": "PTO Backhoes"
+          }
+        ]
+      },
+      {
+        "slug": "pto-stump-grinders",
+        "name": "PTO Stump Grinders",
+        "children": [
+          {
+            "slug": "standard-stump-grinders",
+            "name": "Standard Stump Grinders"
+          },
+          {
+            "slug": "hydraulic-stump-grinder",
+            "name": "Hydraulic Stump Grinder"
+          }
+        ]
+      },
+      {
+        "slug": "log-skidding-winch",
+        "name": "Log Skidding Winch",
+        "children": [
+          {
+            "slug": "log-skidding-winch",
+            "name": "Log Skidding Winch"
+          }
+        ]
+      },
+      {
+        "slug": "hay-equipments",
+        "name": "Hay Equipments",
+        "children": [
+          {
+            "slug": "hay-baler",
+            "name": "Hay Baler"
+          },
+          {
+            "slug": "hay-wrapper",
+            "name": "Hay Wrapper"
+          },
+          {
+            "slug": "hay-rake-tedder",
+            "name": "Hay Rake Tedder"
+          },
+          {
+            "slug": "hay-equipment-combo",
+            "name": "Hay Equipment Combo"
+          },
+          {
+            "slug": "disc-mower",
+            "name": "Disc Mower"
+          }
+        ]
+      },
+      {
+        "slug": "drum-plug-aerators",
+        "name": "Drum Plug Aerators",
+        "children": [
+          {
+            "slug": "drum-plug-aerators",
+            "name": "Drum Plug Aerators"
+          }
+        ]
+      },
+      {
+        "slug": "landscaping",
+        "name": "Landscaping",
+        "children": [
+          {
+            "slug": "land-planes",
+            "name": "Land Planes"
+          },
+          {
+            "slug": "box-blades",
+            "name": "Box Blades"
+          },
+          {
+            "slug": "landscape-rakes",
+            "name": "Landscape Rakes"
+          },
+          {
+            "slug": "rear-blades",
+            "name": "Rear Blades"
+          },
+          {
+            "slug": "arena-spin-harrow-groomers",
+            "name": "Arena Spin Harrow Groomers"
+          },
+          {
+            "slug": "crimper-rollers",
+            "name": "Crimper Rollers"
+          }
+        ]
+      },
+      {
+        "slug": "tillage",
+        "name": "Tillage",
+        "children": [
+          {
+            "slug": "rotary-tillers",
+            "name": "Rotary Tillers"
+          },
+          {
+            "slug": "disc-harrows",
+            "name": "Disc Harrows"
+          },
+          {
+            "slug": "subsoiler",
+            "name": "Subsoiler"
+          }
+        ]
+      },
+      {
+        "slug": "trailer",
+        "name": "Trailer",
+        "children": [
+          {
+            "slug": "trailer",
+            "name": "Trailer"
+          }
+        ]
+      },
+      {
+        "slug": "pto-cement-mixer",
+        "name": "PTO Cement Mixer",
+        "children": [
+          {
+            "slug": "pto-cement-mixer",
+            "name": "PTO Cement Mixer"
+          }
+        ]
+      },
+      {
+        "slug": "hitches",
+        "name": "Hitches",
+        "children": [
+          {
+            "slug": "hitches",
+            "name": "Hitches"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "woodworking-machinery",
+    "name": "Woodworking Machinery",
+    "seoTitle": "Woodworking Machinery for Sale UK & Export | Machinery Group Ltd",
+    "seoDescription": "Sawmills, stump grinders, log splitters, conveyors, wood chippers, edgers and trailer kits supplied in the UK with worldwide export.",
+    "heroImage": "/images/woodworking-machinery.jpg",
+    "heroSubtitle": "Wood processing equipment for farms, forestry and workshops.",
+    "features": [
+      "Sawmill sizes across multiple inch classes",
+      "Wood chippers, splitters, conveyors and edgers",
+      "Trailer kits and accessories for mobility"
+    ],
+    "faq": [
+      {
+        "question": "Do you offer sawmill trailer kits?",
+        "answer": "Yes \u2014 see Sawmill Trailer Kits for available options."
+      },
+      {
+        "question": "Can you export woodworking equipment worldwide?",
+        "answer": "Yes \u2014 worldwide export and shipping can be arranged."
+      }
+    ],
+    "subcategories": [
+      {
+        "slug": "sawmills",
+        "name": "Sawmills",
+        "children": [
+          {
+            "slug": "18-inch-sawmill",
+            "name": "18 inch Sawmill"
+          },
+          {
+            "slug": "22-inch-sawmills",
+            "name": "22 inch Sawmills"
+          },
+          {
+            "slug": "26-inch-sawmills",
+            "name": "26 inch Sawmills"
+          },
+          {
+            "slug": "32-inch-sawmills",
+            "name": "32 inch Sawmills"
+          },
+          {
+            "slug": "36-inch-sawmills",
+            "name": "36 inch Sawmills"
+          }
+        ]
+      },
+      {
+        "slug": "stump-grinders",
+        "name": "Stump Grinders",
+        "children": [
+          {
+            "slug": "stump-grinders",
+            "name": "Stump Grinders"
+          }
+        ]
+      },
+      {
+        "slug": "log-skidding-winch",
+        "name": "Log Skidding Winch",
+        "children": [
+          {
+            "slug": "log-skidding-winch",
+            "name": "Log Skidding Winch"
+          }
+        ]
+      },
+      {
+        "slug": "log-splitters",
+        "name": "Log Splitters",
+        "children": [
+          {
+            "slug": "kinetic-log-splitter",
+            "name": "Kinetic Log Splitter"
+          },
+          {
+            "slug": "log-splitter-processor-with-conveyor",
+            "name": "Log Splitter Processor with Conveyor"
+          }
+        ]
+      },
+      {
+        "slug": "conveyors",
+        "name": "Conveyors",
+        "children": [
+          {
+            "slug": "firewood-conveyor",
+            "name": "Firewood Conveyor"
+          },
+          {
+            "slug": "heavy-duty-conveyor",
+            "name": "Heavy Duty Conveyor"
+          }
+        ]
+      },
+      {
+        "slug": "wood-chippers",
+        "name": "Wood Chippers",
+        "children": [
+          {
+            "slug": "standard-pto-wood-chippers",
+            "name": "Standard PTO Wood Chippers"
+          },
+          {
+            "slug": "hydraulic-pto-wood-chipper",
+            "name": "Hydraulic PTO Wood Chipper"
+          }
+        ]
+      },
+      {
+        "slug": "single-blade-edger",
+        "name": "Single Blade Edger",
+        "children": [
+          {
+            "slug": "single-blade-edger",
+            "name": "Single Blade Edger"
+          }
+        ]
+      },
+      {
+        "slug": "sawmill-trailer-kits",
+        "name": "Sawmill Trailer Kits",
+        "children": [
+          {
+            "slug": "sawmill-trailer-kits",
+            "name": "Sawmill Trailer Kits"
+          }
+        ]
+      }
+    ]
+  }
+]
